@@ -3,8 +3,7 @@ Welcome to the Project_Kaiju Wiki!
 ## Team
 * Bjorn Oudkerk [Lead Dev/Scrum Master]
 * Jaimy Koster 
-
-
+**
 * Tijn Kroon [Lead Art]
 * Luc de Wolf [Product Owner]
 * Lucas Carver
