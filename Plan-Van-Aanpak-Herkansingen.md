@@ -1,6 +1,6 @@
 # K1
 
-* Userstories uit een Usertest halen, deze notuleren in een trello board [Link] en labelen als optimalisaties.
+* Userstories uit een Usertest halen, deze notuleren in een trello board [Link](https://trello.com/b/OYlWIaHd/cgi-inhaal-sprint-1) en labelen als optimalisaties.
     * Userstories
     * To Do's aanmaken die deze userstories representeren
     * To Do's Linken en Labellen. 
