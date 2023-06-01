@@ -310,3 +310,21 @@ Feedback:
 * Weinig mechanics erbij vergeleken laatste sprint.
 * Veel assets in presentatie, weinig in environment assets zichtbaar.
 * Spel is heel eenvoudig.
+
+***
+
+# Sprint 4 (CGI-Reperatie)
+
+### 31 - 5
+
+We hebben besproken met Erwin wat we het beste konden doen met onze "riley en jori" situatie. We hebben hier uit de conclussie getrokken dat we een afspraak met silvan moeten maken en met hem moesten bespreken wat ons idee was voor hun om een zo'n eerlijk mogelijke manier zodat hij het ook goed zou keuren en dat die 2 nog een kans hebben om hun examen te halen zonder dat wij er betrokken mee hoeven te zijn. 
+
+Ook wouden wij dit gesprek gebruik om nog wat duidelijkheid te krijgen op sommige beoordelingen. 
+
+Waaronder K2W2, en K3W2. 
+
+K2W2 waren we op gezakt mogelijk i.v.m. de test footage die jori leverde zonder ons in te lichten. En vervolgens onze fout van niet meer duidelijk zijn over onze test footage die met robin was opgenomen
+
+K3W2 was het onduidelijk omdat deze niet echt verwerkt was in het Herkansings plan van silvan maar erwin zei dat om te slagen moeten we alle onderdelen voldoende afronden
+
+Plan voor morge is hopelijk het gesprek te houden en op een plan komen die voor ons allemaal het beste is 
