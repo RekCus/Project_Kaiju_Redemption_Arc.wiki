@@ -313,7 +313,7 @@ Feedback:
 
 ***
 
-# Sprint 4 (CGI-Reperatie)
+# Sprint 4 (CGI-Reparatie)
 
 ### 31 - 5
 
