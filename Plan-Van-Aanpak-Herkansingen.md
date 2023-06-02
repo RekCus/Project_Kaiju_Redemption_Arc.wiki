@@ -20,7 +20,7 @@
 
 * Voer een goed gedocumenteerd usertest uit.
     * Liever meerderen, voorkeur naar 3
-    * Meer uitgebreiden vragenlijst voor de tester
+    * ~~Meer uitgebreiden vragenlijst voor de tester~~
     * Bug report forum op de wiki
 
 # K3 
