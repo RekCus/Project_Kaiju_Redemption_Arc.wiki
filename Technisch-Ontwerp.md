@@ -12,4 +12,8 @@ Lijnen worden getrokken, allemaal met dezelfde positite tussen A en B gerepresen
 
 ![9079c197914f4bb93341b43c37018543920684fd](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/ffd25032-e7f4-47a5-b1ca-974f00a041a5)
 
+# Waypoints
 
+:red_circle::blue_circle::green_circle::yellow_circle:
+
+# Railmovement
