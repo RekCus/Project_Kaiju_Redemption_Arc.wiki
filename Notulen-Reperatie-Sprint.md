@@ -25,3 +25,15 @@ Daarnaast hadden wij van Silvan verduidelijking gekregen inverband met onze resu
 Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voorbereidingen ondernomen om voor te bereiden op de usertests die morgen zullen plaatsnemen.
 
 ### 02 - 06
+
+### Weekend
+
+### 05 - 06
+
+### 06 - 06
+
+### 07 - 06
+
+### 08 - 06
+
+### 09 - 06
