@@ -21,7 +21,7 @@
 * Voer een goed gedocumenteerd usertest uit.
     * Liever meerderen, voorkeur naar 3
     * ~~Meer uitgebreiden vragenlijst voor de tester~~ [01/06]
-    * Bug report forum op de wiki
+    * ~~Bug report forum~~ op de wiki
 
 # K3 
 
