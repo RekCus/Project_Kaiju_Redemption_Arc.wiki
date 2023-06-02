@@ -23,3 +23,5 @@ Daarna zijn we tot een conclussie gekomen dat het splitsen van de teams een real
 Daarnaast hadden wij van Silvan verduidelijking gekregen inverband met onze resultaten en benodigdheden van deze sprint. Dit is genotuleerd in een document en hebben wij aan het andere team, Riley en Jori, mee gegeven zodat hun zo goed mogelijk verder kunnen gaan met hun CGI-Reperaties.
 
 Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voorbereidingen ondernomen om voor te bereiden op de usertests die morgen zullen plaatsnemen.
+
+### 02 - 06
