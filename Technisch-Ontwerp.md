@@ -14,6 +14,10 @@ Lijnen worden getrokken, allemaal met dezelfde positite tussen A en B gerepresen
 
 # Waypoints
 
-:red_circle::blue_circle::green_circle::yellow_circle:
+Via inheritance maken wij gebruik van 4 verschillende Waypoint types, allemaal gebaseerd vanuit de originele waypoint. Het Railmovement systeem controleert dan welk type waypoint het is bij aangekomen, en dan 
+
+:green_square:
+
+:red_square::blue_square::yellow_square:
 
 # Railmovement
