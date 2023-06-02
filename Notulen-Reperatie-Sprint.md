@@ -14,7 +14,7 @@ K3W2 was het onduidelijk omdat deze niet echt verwerkt was in het Herkansings pl
 
 Plan voor morge is hopelijk het gesprek te houden en op een plan komen die voor ons allemaal het beste is 
 
-### 01 - 06 (Ochtend)
+### 01 - 06 
 
 In de ochtend gelijk gezeten met Silvan en Erwin, waar we onze situatie hebben uitgelegd en de E-Mail hadden besproken. 
 
@@ -22,4 +22,4 @@ Daarna zijn we tot een conclussie gekomen dat het splitsen van de teams een real
 
 Daarnaast hadden wij van Silvan verduidelijking gekregen inverband met onze resultaten en benodigdheden van deze sprint. Dit is genotuleerd in een document en hebben wij aan het andere team, Riley en Jori, mee gegeven zodat hun zo goed mogelijk verder kunnen gaan met hun CGI-Reperaties.
 
-Buitenom, hebben wij voor de middag een gedetaieerde to-do lijst gemaakt met wat wij gaan doen in de CGI-Reperatie sprint.
+Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voorbereidingen ondernomen om voor te bereiden op de usertests die morgen zullen plaatsnemen.
