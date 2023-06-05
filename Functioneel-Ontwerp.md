@@ -20,6 +20,8 @@ De doelstelling van Zeebeest is het trekken en werven van potentiele werknemers 
 
 ## GunLook
 
+Tentakels en anderen doelwitten zullen niet altijd voor recht voor de speler's neus komen, daarom kan de speler links en rechts kijken om deze nog steeds in het vezier te krijgen. Dit maakt gebruik van de Q en E knoppen voor links en rechts De hoeveelheid rotatie is vast, en werkt in een snelle hoofd omdraai. 
+
 ```mermaid
   flowchart TD;
       idStart(( ))-->idMouseEvent(Player moved mouse);
