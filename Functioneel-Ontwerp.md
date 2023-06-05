@@ -35,6 +35,8 @@ De doelstelling van Zeebeest is het trekken en werven van potentiele werknemers 
 
 ## Tentacle Attack
 
+De tentakel zal een visueel effect hebben om te indiceren dat hij bijna gaat aanvallen. Val de tentakel snel genoeg aan, en zijn aanval breekt af. Dit creëert een nood voor de speler om snel te reageren en zijn doelwitten te prioriseren. Vaalt de speler in dit aspect? Dan word hij geraakt en krijgt hij schade. 
+
 ```mermaid
  flowchart TD;
       idStart(( ))-->idAttack(Tentacle starts attack);
