@@ -4,25 +4,15 @@ Project Kaiju, nu titelt Zeebeest, begon als een 3-speler co-op PVE spel waar je
 
 ## Pivot concept
 
-Nu is Zeebeest een single-player, on-rail shooter. De speler bemand een turret-stijl geweer aan de tip van een kleine boot, klein genoeg om door de kleine havens te varen waar de oktopus aanvalt. In een donkere atmosfeer vecht je met het monster groter dan leven, maak je geen zorgen, de boot houdt zijn koers.
+Nu is Zeebeest een single-player, on-rail shooter. De speler bemand een turret-stijl geweer aan de boeg van een FRISC, klein genoeg om door de kleine havens te varen waar de oktopus aanvalt. In een donkere atmosfeer vecht je met het monster groter dan leven. 
 
 ## Gameplay en Doel
 
-Het doel van het spel is om aan het eind van het level te komen. In hun weg worden ze gestopt door tentakels en anderen obstakels. De speler vaart tegen de klok met een kleine levens meter die de speler hoog moet houden met snelle reacties en snellere keuzes. 
+De speler maakt gebruik van een waypoint systeem om van punt A naar B te gaan met een automatische snelheid. Hier wordt bezier wiskunde toegepast zodat de speler soepelle bochten maakt door het water heen inplaats van harde rotaties. De speler kan een kleine deviatie maken van dit pad door links en rechts te varen om obstakles, aanvallen, en projectielen te vermijden. Eens de boot bij specefieke waypoints aankomt komt deze tot een stop en neemt de speler beheer van het geweer. Schiet alle tentacles neer en verdedig jezelf om zo snel mogelijk weer weg te kunnen varen. Het doel is uiteindelijk om binnen de tijd met voldoende levens-punten naar het eind te komen, en de monster octopus te verslaan. 
 
-## Interacties
+## Doelgroep en Doelsteling
 
-Hier onder kan de interacties vinden die de speler heeft met het spel, wat voornamelijk via het geweer is. 
+De doelstelling van Zeebeest is het trekken en werven van potentiele werknemers voor de Marine. De ideale doelgroep zijn dus mannen en vrouwen tussen de leeftijd 17 en 21 met een affiniteit met denken in stresvolle situaties en strategisch inzicht.
 
-```mermaid
-  flowchart TD;
-      idStart(( ))-->idMouseEvent(Player moved mouse);
-      idMouseEvent-->idRot(Rotate gun towards mouse position);
-      idStart-->idA(Player pressed the A key);
-      idA-->idPanRight(Pan camera to the right and rotate the gun with it);
-      idStart-->idD(Player pressed the D key);
-      idD-->idPanLeft(Pan camera to the left and rotate the gun with it);
-      idRot-->idStop(( ));
-      idPanRight-->idStop;
-      idPanLeft-->idStop;
-```
+# Interacties
+
