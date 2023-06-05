@@ -1,4 +1,6 @@
-## Origineel concept en inspiraties
+# Game Concept
+
+## Orgineel concept
 
 Project Kaiju, nu titelt Zeebeest, begon als een 3-speler co-op PVE spel waar je gezamenlijk een boot bemande en moest communiceren tussen spelers om nuttige informatie zoals monster locaties, en de benodigde rotatie van het schip kon doorgeven. Dit level aan teamwerk bracht een level aan tactiek in het spel.
 
@@ -16,3 +18,33 @@ De doelstelling van Zeebeest is het trekken en werven van potentiele werknemers 
 
 # Interacties
 
+## GunLook
+
+```mermaid
+  flowchart TD;
+      idStart(( ))-->idMouseEvent(Player moved mouse);
+      idMouseEvent-->idRot(Rotate gun towards mouse position);
+      idStart-->idA(Player pressed the A key);
+      idA-->idPanRight(Pan camera to the right and rotate the gun with it);
+      idStart-->idD(Player pressed the D key);
+      idD-->idPanLeft(Pan camera to the left and rotate the gun with it);
+      idRot-->idStop(( ));
+      idPanRight-->idStop;
+      idPanLeft-->idStop;
+```
+
+## Tentacle Attack
+
+```mermaid
+ flowchart TD;
+      idStart(( ))-->idAttack(Tentacle starts attack);
+      idAttack-->idLean(Tentacle leans back);
+      idLean-->idPause(Tentacle pauses);
+      idPause-->idParticle(Show particle effect);
+      idParticle-->idCheckPlayerDmg{ };
+      idCheckPlayerDmg-->|Player did enough damage during pause|idFlinch(Tentacle flinches and stops it's attack);
+      idCheckPlayerDmg-->|Player didn't do enough damage during pause|idResumeAttack(Tentacle attacks player);
+      idFlinch-->idStopAnim(Tentacle stops animation);
+      idResumeAttack-->idStopAnim;
+      idStopAnim-->idStop(( ));
+```
