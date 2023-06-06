@@ -1,5 +1,7 @@
 ## Bjorn Ravensberger, 21, Man
 
+Datum: 05-06-2023
+
 [Usertest Video](https://youtu.be/EkBrd0YerNw)
 
 ### Notes
@@ -31,11 +33,15 @@ Nadat de tester verteld was dat dit het eind van de gameplay was namen wij de vr
 
 ### Conclusie
 
+Uit deze user test haalden we advies gerelateerd tot de directe speler ervaring in hoe het spel bestuurd werd en hoe we via player feedback de ervaring konden verbeteren. Volgens de tester voelde het varen van punt A naar B niks anders dan tijdsverdrijf waarin hij niks kon doen, praktisch gezien moest hij alleen wachten. Ook vonden wij het advies van de off-screen markers heel interesant aangezien dit een idee was dat nog niet eerder ons voorbij was gekomen, en zullen we graag meenemen in de toekomst. Reflectie op deze feedback kan je terug vinden in de trello
 
 ***
 
 
 ## Martijn van de Meer, 27, Man
+
+Datum: 02-06-2023
+
 
 [Usertest Video](https://youtu.be/yi2IQ9bG6GM)
 
