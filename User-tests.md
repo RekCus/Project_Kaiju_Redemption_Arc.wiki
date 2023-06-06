@@ -1,3 +1,36 @@
+## Bjorn Ravensberger, 21, Man
+
+[Usertest Video](https://youtu.be/EkBrd0YerNw)
+
+### Notes
+
+Na het notuleren van de naam een leeftijd begon de tester zijn test. Gelijk zagen we dat het probleem met de bezier curves nog steeds aanwezig was aangezien hij rechte lijnen trok door scenery inplaats van mooie bochten er omheen. Ongeveer 40 seconden in werd de tester bewust gesteld dat als hij op het scherm drukte dat de muis zich zal verbergen. Een minuut in en de eerste vijanden komen in spel, snel realizeerde het test subject al dat deze buiten berijk konden spawnen maar realizeerde zich nog niet dat hij de camera kon draaien. Na een kort moment werdt hij op de controls gewezen om de camera te draaien. Hij merkte op dat de tentakles op een goede snelheid verslagen waren, dat het niet te snel of te lang was. Drie minuten in kwam hij de bug tegen dat een enemy op dezelfde locatie spawnde als de gene die niet was verslagen. Aan het eind nog de bug dat de boot audio loopt zonder dat de boot beweegt. Hierna volgde de vragenlijst.  
+
+### Vragenlijst
+
+* ?: Wat vond u van het level. Was het mooi gemaakt of vond u dat het een beetje leeg was
+  * A: Goed uit qua thema/vibe. Voelt een beetje leeg op z’n momenten. Goede water shader
+* ?: Hoe vond u de shooting mechanics. Voelde het goed of was het een beetje “Janky”
+  * A: Shooting voelde satisfying, merkte recoil
+* ?: Vond u de Camera Controls goed of waren ze een beetje te intensief
+  * A: Camera movement irritant, niet natural
+* ?: Was de boot movement smooth van punt naar punt of voelde het te snel of onstabiel
+  * A: Voelde niet relevant tot de main game, voelde onnodig
+* ?: Wat vond u van de “Gameplay Loop”. Miste er wat?
+  * A: Repetitive, zit niet veel verandering in
+* ?: Wat vond u van de Art Style. Paste het bij de game’s setting of was het iets te onoverzichtelijk
+  * A: Artstijl was coherent en paste goed bij elkaar. Goed ‘haunting’ thema
+* ?: Kwam u nog bugs die uw ervaring hinderede
+  * A: Een te snelle boot bracht een ongeladen shader en een blauwe flits in de lucht 
+* ?: Wat zou u nog willen zien verwerkt worden in deze game, en leg het graag uit
+  * A: Een ander soort camera movement, en out-of-view markers
+
+### Conclusie
+
+
+***
+
+
 ## Martijn van de Meer, 27, Man
 
 [Usertest Video](https://youtu.be/yi2IQ9bG6GM)
@@ -23,15 +56,6 @@ Na het notuleren van de naam een leeftijd begon de tester zijn test. Gelijk zage
 * ?: Kwam u nog bugs die uw ervaring hinderede
   * A: Clipte door scenery 
 * ?: Wat zou u nog willen zien verwerkt worden in deze game, en leg het graag uit
-  * A: Een einde, een winconditie en een lose condition. 
+  * A: Een einde, een winconditie en een lose condition.
 
-## Robin Knol 21
-* Audio Balancing luid
-* Camera snapping links rechts is te snel
-* Artstyle is goed samen met de atmosfeer. Tentacles voelen alsof ze buiten de artstyle vallen. 
-* Gelooft dat de gameplay goed kan zijn met meer tijd
-* Hoofd van het monster mist ook detail tot realisme. 
-* Meer manual camera controls.
-* Meer uitdaging, meer activiteiten tussen encounters
-
-Zie video bijlagen Sharepoint
+### Conclusie 
