@@ -1,6 +1,12 @@
 ## Martijn van de Meer, 27, Man
 
-[Playtest Video](https://youtu.be/yi2IQ9bG6GM)
+[Usertest Video](https://youtu.be/yi2IQ9bG6GM)
+
+### Notes
+
+Na het notuleren van de naam een leeftijd begon de tester zijn test. Gelijk zagen we dat het probleem met de bezier curves nog steeds aanwezig was aangezien hij rechte lijnen trok door scenery inplaats van mooie bochten er omheen. Ongeveer 40 seconden in werd de tester bewust gesteld dat als hij op het scherm drukte dat de muis zich zal verbergen. Een minuut in en de eerste vijanden komen in spel, snel realizeerde het test subject al dat deze buiten berijk konden spawnen maar realizeerde zich nog niet dat hij de camera kon draaien. Na een kort moment werdt hij op de controls gewezen om de camera te draaien. Hij merkte op dat de tentakles op een goede snelheid verslagen waren, dat het niet te snel of te lang was. Drie minuten in kwam hij de bug tegen dat een enemy op dezelfde locatie spawnde als de gene die niet was verslagen. Aan het eind nog de bug dat de boot audio loopt zonder dat de boot beweegt. Hierna volgde de vragenlijst.  
+
+### Vragenlijst
 
 * ?: Wat vond u van het level. Was het mooi gemaakt of vond u dat het een beetje leeg was
   * A: Opzich goede locatie en logisch opgevuld. (Alleen problemen door het bezier systeem) Goede sfeer
