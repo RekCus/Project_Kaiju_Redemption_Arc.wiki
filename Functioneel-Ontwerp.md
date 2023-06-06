@@ -16,7 +16,13 @@ De speler maakt gebruik van een waypoint systeem om van punt A naar B te gaan me
 
 De doelstelling van Zeebeest is het trekken en werven van potentiele werknemers voor de Marine. De ideale doelgroep zijn dus mannen en vrouwen tussen de leeftijd 17 en 21 met een affiniteit met denken in stresvolle situaties en strategisch inzicht.
 
+## OnePage
 
+![image](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/63a2d315-2a76-4a0b-8d13-724eb4a686f9)
+
+## Gameplay Loop
+
+![image](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/2552ea7c-8af5-465d-958d-6994dc045413)
 
 # Interacties
 
