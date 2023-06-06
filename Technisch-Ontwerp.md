@@ -26,6 +26,9 @@ Via inheritance maken wij gebruik van 4 verschillende Waypoint types, allemaal g
 
 # Camera Tilt
 ## Oude systeem (Angle Snap)
+
+![Old Angle Snap System](https://cdn.discordapp.com/attachments/1085706917835444226/1115619039331483778/Aimsnap.gif)
+
 Het huidige (oude) systeem dat we nu hebben laat je 3 verschillende hoeken zien om je tegenstanders te kunnen aanvallen. Hiervoor moet je op Q en E drukken om te kiezen welke angel je wilt zien.
 
 Deze hoeken zijn alleen een beetje matig. We hebben meerdere keren commentaar gekregen van de user tests dat deze niet zo goed aanvoelen omdat je bijvoorbeeld een tegenstander net ‘out of frame’ ziet en je erop mikt maar vervolgens de camera angel veranderd Gaat je crosshair gelijk mee en moet je weer je muis van plek veranderen alleen maar om op je tegenstander te kunnen schieten.
