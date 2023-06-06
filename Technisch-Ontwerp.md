@@ -1,28 +1,44 @@
 
-![Waypoint Example](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/344eb581-7715-406e-92b8-6987ab9902c9)
 # Waypoint System
 
-Waypoints worden verzameld in de Waypoint Manager Singleton, en worden vervolgens een Bezier path erdoor aangewezen. Deze gebruikt een Quadratic Bezier calculatie waar de curve strength de deviatie van de twee onzichtbare punten voorstelt. Hieronder heb ik een voorbeeld van mijn workflow in Unity, waar ik gebruik maak van editor buttons om een level lay-out te creëren. 
+Eens, wegens de pivot, we een Way point Systeem nodig hadden, hebben we een basis systeem gemaakt die punten op de kaart zetten en de speler er tussen zal bewegen in constante motie en zonder draai. Dit voelde natuurlijk in gameplay zeer stijf en elke keer als de camera snapte naar de nieuwe look at rotatie, bracht het de speler uit de immersie. Hiervoor was een oplossing nodig.
+
+![Waypoint Example](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/344eb581-7715-406e-92b8-6987ab9902c9)
+
+
+
+
+## Quadratic Bezier Curves
+
+![Animation](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/23d0bcb6-f320-487c-8705-cf9b55103198)
+
+Een wiskundige formule die, aan de hand van 4 punten en een index t die van 0 tot 1 een positie bepaald die over de index een curve representeert. Dit doet het door drie lijnen te tekenen tussen de 4 punten, deze zijn genoteerd; <br>
+P0 –P1, [Grijs] <br>
+P1 – P2, [Grijs] <br>
+P2 – P3. [Grijs] <br>
+Vanuit deze drie lijnen worden twee lijnen getekend op het index t punt. <br>
+P0P1 – P1P2 [Groen] <br>
+P1P2 – P2P3 [Groen] <br>
+En hieruit wordt de laatste lijn getrokken tussen de laatste twee lijnen [Blauw]. De index t op die laatste lijn is vervolgens het punt die de Bezier curve opmaakt [Rood]. In praktijk ziet het er zo uit. 
+
+![Bezier path wiskunde](https://upload.wikimedia.org/wikipedia/commons/d/db/B%C3%A9zier_3_big.gif)
+<br>
+![High Contrast Formula](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/7d2274dd-ebab-4132-9d3f-577e28e5b227)
+## Aftstand en ‘Curve Strength’
+
+Toen ik dit testte deed ik dit op een klein schaal met een static nummer [1] als amplificatie tot de 2 extra punten. Hier kwamen problemen mee later toen we het omhoog schaalde naar grotere afstanden tussen way points. Dit paste ik aan door een CurveStrength variabel in mijn way points. Deze update vanuit de WaypointManager.
+
+## Editor Tools
+
+Om constant gesleep te voorkomen en een goede workflow te hebben om levels op te bouwen maken we gebruik van verschillende editor buttons. Functions die nergens in de code aangeroepen wordt behalve voor wanneer editor knop ingedrukt wordt. 
 
 ![Een gif van hoe het waypoint systeem werkt](https://cdn.discordapp.com/attachments/1090535677290086440/1106490616780685322/Animation.gif)
 
-Hier is een visueel voorbeeld hoe een Bezier Curve werkt in een wiskundige manier.
-
-![Bezier path wiskunde](https://upload.wikimedia.org/wikipedia/commons/d/db/B%C3%A9zier_3_big.gif)
-
-Lijnen worden getrokken, allemaal met dezelfde positite tussen A en B gerepresenteerd door t die tussen 0.0 en 1.0 staat. Het bezier punt is waar al deze lijnen gezamelijk bij elkaar komen. De formule daarvoor is: 
-
-![High Contrast Formula](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/7d2274dd-ebab-4132-9d3f-577e28e5b227)
-
-# Waypoints
-
-Via inheritance maken wij gebruik van 4 verschillende Waypoint types, allemaal gebaseerd vanuit de originele waypoint. Het Railmovement systeem controleert dan welk type waypoint het is bij aangekomen, en dan 
-
-:green_square:
-
-:red_square::blue_square::yellow_square:
+***
 
 # Railmovement
+
+***
 
 # Camera Tilt
 ## Oude systeem (Angle Snap)
