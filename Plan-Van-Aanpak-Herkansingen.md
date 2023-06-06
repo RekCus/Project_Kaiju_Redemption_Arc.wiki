@@ -13,7 +13,7 @@
 
 * Technisch ontwerp verder uitwerken en onderbouwen
     * Railmovement Systeem onderbouwen [Verschillende behaviours waypoints]
-    * Wavesystem
+    * Oude + Nieuwe Camera Systeem (voor "Sprint 5")
     * Gunmovement
 
 # K2
