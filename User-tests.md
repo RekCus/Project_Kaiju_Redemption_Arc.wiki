@@ -73,3 +73,5 @@ Aan het eind nog de bug dat de boot audio loopt zonder dat de boot beweegt. Hier
   * A: Een einde, een winconditie en een lose condition.
 
 ### Conclusie 
+
+Het belangrijkste wat we hieruit hebben we getrokken dat het spel in z'n geheel niet compleet is. Dat de win en lose condition missen maakt het een lege ervaring en uiteindelijk niet een game, terwijl de gameplay loop wel goed voelde. 
