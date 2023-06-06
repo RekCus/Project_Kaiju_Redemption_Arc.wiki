@@ -23,3 +23,46 @@ Via inheritance maken wij gebruik van 4 verschillende Waypoint types, allemaal g
 :red_square::blue_square::yellow_square:
 
 # Railmovement
+
+# Camera Tilt
+## Oude systeem (Angle Snap)
+Het huidige (oude) systeem dat we nu hebben laat je 3 verschillende hoeken zien om je tegenstanders te kunnen aanvallen. Hiervoor moet je op Q en E drukken om te kiezen welke angel je wilt zien.
+
+Deze hoeken zijn alleen een beetje matig. We hebben meerdere keren commentaar gekregen van de user tests dat deze niet zo goed aanvoelen omdat je bijvoorbeeld een tegenstander net ‘out of frame’ ziet en je erop mikt maar vervolgens de camera angel veranderd Gaat je crosshair gelijk mee en moet je weer je muis van plek veranderen alleen maar om op je tegenstander te kunnen schieten.
+
+Dus voor dit commentaar hebben we 2 mogelijke alternatieven bedacht.
+## Nieuwe Systemen
+### Linear Rotation
+
+![Linear Rotation Design](https://cdn.discordapp.com/attachments/1085706917835444226/1115618060624212048/image.png)
+
+De manier hoe de linear rotation werkt is dat je je een maximale draai radius hebt, je kunt vervolgens met “Q” of “E” je Camera kantelen maar dan lineair in plaats van dat ie “Snapt” 
+
+Maar als je tegenstander aan de andere kant van het scherm staat kan het lastig zijn om van Links helemaal naar rechts te moeten draaien dus hadden we hiervoor een “Reset Angle” knop (“W”) om je weer terug op het midden te zetten.
+
+**Pro's**
+* Meer controle over de camera angle
+* Makkelijker om te produceren
+
+**Con's**
+* Snelheid kan makkelijk te hoog of te laag zijn
+* Lastig om van maximale linker angel naar de maximale rechter te gaan
+
+### Angle Snap Adjusted
+
+![Angle Snap Adjusted Design](https://cdn.discordapp.com/attachments/1085706917835444226/1115618094900052068/image.png)
+
+Voor de Snap Angle Adjusted hebben we het originele systeem als een basis genomen omdat van andere user tester ze het wel fijn vonden dat het lekker snel en responsieve was maar het probleem bleef de crosshair placement
+
+Voor dit hadden we bedacht dat je bepaalde “Overlap” Area’s had als je crosshair in deze area zit dan “Flipt” ie de positie van de crosshair zodat voor de speler zijn muis relatief op de zelfde plek blijft richten.
+
+Als je in de linker “Overlap” zit en daarna naar rechts gaat kijken dan moet er niets nieuws gebeuren, omdat deze scenario zo uniek is en niet echt van toepassing komt voor de speler hebben we gekozen om alleen maar de positie te “Flippen” als de speler draait naar de kant waar die naartoe wilt richten
+
+**Pro's**
+* Vlot en “snappy”
+* Control Scheme blijft het zelfde dus hoeven spelers zicht niet aan te passen aan het nieuwe systeem als ze de oude niet slecht vonden
+
+**Con's**
+* Meer development resources, omdat je moet vaststellen waar de crosshair zit voordat je van angel veranderd
+* Kan desoriënterend zijn voor sommige spelers
+
