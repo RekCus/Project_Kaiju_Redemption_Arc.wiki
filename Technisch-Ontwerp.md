@@ -26,7 +26,7 @@ En hieruit wordt de laatste lijn getrokken tussen de laatste twee lijnen [Blauw]
 ![High Contrast Formula](https://github.com/RekCus/Project_Kaiju_Redemption_Arc/assets/54799110/7d2274dd-ebab-4132-9d3f-577e28e5b227)
 ## Aftstand en ‘Curve Strength’
 
-Toen ik dit testte deed ik dit op een klein schaal met een static nummer [1] als amplificatie tot de 2 extra punten. Hier kwamen problemen mee later toen we het omhoog schaalde naar grotere afstanden tussen way points. Dit paste ik aan door een CurveStrength variabel in mijn way points. Deze update vanuit de WaypointManager.
+Toen ik dit testte deed ik dit op een klein schaal met een static nummer [1] als amplificatie zoals de calculatie hierboven. Hier kwamen problemen mee later toen we het omhoog schaalde naar grotere afstanden tussen way points. Dit paste ik aan door een CurveStrength variabel in mijn way points. Deze worden geupdate vanuit de WaypointManager. Dit zorgt er voor dat curves hetzelfde werken op grotere afstanden 
 
 ## Editor Tools
 
