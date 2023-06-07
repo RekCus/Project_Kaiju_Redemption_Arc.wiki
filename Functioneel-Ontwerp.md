@@ -2,7 +2,7 @@
 
 ## Orgineel concept
 
-Project Kaiju, nu titelt Zeebeest, begon als een 3-speler co-op PVE spel waar je gezamenlijk een boot bemande en moest communiceren tussen spelers om nuttige informatie zoals monster locaties, en de benodigde rotatie van het schip kon doorgeven. Dit level aan teamwerk bracht een level aan tactiek in het spel.
+Project Kaiju, nu titelt Zeebeest, begon als een 3-speler gezamelijk multiplayer spel waar je gezamenlijk een boot bemande en moest communiceren tussen spelers om nuttige informatie zoals monster locaties, en de benodigde rotatie van het schip kon doorgeven. Dit level aan teamwerk bracht een level aan tactiek in het spel.
 
 ## Pivot concept
 
