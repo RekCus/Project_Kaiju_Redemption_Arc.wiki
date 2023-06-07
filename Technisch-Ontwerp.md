@@ -38,7 +38,17 @@ Om constant gesleep te voorkomen en een goede workflow te hebben om levels op te
 
 # Railmovement
 
-## 
+## Basic set-up
+
+Een rail follower script doet twee dingen, het volgt het pad en geeft aan wanneer hij bij zijn destinatie is aangekomen. Het doet dit door de afstand te pollen tussen 0 en 1, dit wordt gerepresenteerd door de currentProgress variable. Deze kon toen alleen linear over deze lijn bewegen zonder vertraging, acceleratie, en pauzes. 
+
+## Ease-In & Out
+
+Gebruik maakend van de Mathf.Max kunnen we calculaties maken die langzaam de snelheid verminderen We zetten de snelheid precentage gelijk tot de progress, of inversed als hij versneld. Door het gebruik van een minimum speed percentage zorgen we er voor dat deze snelheid nooit lager dan die percentage.
+
+## Toekomstige veranderingen
+
+Om de harde stop te voorkomen zonder het spel te langzaam te laten voelen willen we dit omzetten naar een expentionele curve inplaats van een linear curve
 
 ***
 
