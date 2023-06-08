@@ -54,7 +54,7 @@ Retrospective compleet uitgewerkt. Ligte aanpassingen aan de presentatie liggend
 
 # Retrospective
 
-## Tean reflectie
+## Team reflectie
 
 ### Sprint 1:
 
