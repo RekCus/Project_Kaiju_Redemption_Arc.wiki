@@ -42,6 +42,75 @@ Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voo
 
 # Retrospective
 
+## Tean reflectie
+
+### Sprint 1:
+
+Pro's:
+* Sterk en goed concept. Snel geleverde art. Networking was al sterk opgeschoten.
+
+In-Betweens:
+* AVO Examens en Ziekte maakte het gezamenlijk werken moeilijk.
+
+Con's:
+* Te veel mensen die zich lieten afleiden door het spelen van fighting games.
+* Concept scope was niet heel sterk haalbaar
+* Geen Demo built/voorbeelden gameplay in de sprint review presentatie.
+* We miste een basis aan het eind.
+* Gebroken been
+* Late leveringen en er werden geen strikte deadlines aangehouden.
+* HDRP gekozen zonder goede redenen
+
+### Sprint 2:
+
+Pro's:
+* Networking basis af.
+* Shipmovement af.
+* 3D-Models waren goed en sommige zelfs af
+* Gunrotatie herschreven
+* Samenwerking tussen Artists en Developers
+
+
+In-Betweens:
+* Pivot was een goed idee, maar een beetje te laat. Zorgde voor een meer haalbaar product. Hadden heel veel code moeten schrappen om het nieuw concept te passen. 
+
+
+Con's:
+* Pivot, veel werk was geschrapt om deze pivot mogelijk te maken incl. Boatmovement en Networking. 
+* Online communicatie (i.v.m. blessure)
+* Networking was moeilijk te begrijpen en integreren
+* Geen communicatie vanuit bepaalde developers over wat er specifiek gemaakt moet worden.
+* Team’s Mindset ging naar achter. Sprint review en nabespreking liet ons achter met een laag moraal
+
+### Mei Vakantie
+* Klant was tevreden met vooruitgang in art
+* Geen finished gameloop, communicatie vanuit huis
+
+
+### Sprint 3:
+
+Pro's:
+
+* Level design
+* Art zag er heel goed uit
+* Snelheid ging snel omhoog tussen Jaimy en Bjorn.
+* Eind push.
+
+In-Betweens:
+* Goede flexibele workflow
+* Presentatie voor artists
+
+Con's:
+* Trello werd niet meer bijgehouden of upgedate
+* Moraal lag laag vanuit sociala kloof tussen team en lage productie
+* Verachting groeide in het team
+* Geen daily stand-ups/down, communicatie was onderling
+* Communicatie en Management opgegeven.
+* Final concept was laat, veel werd geschrapt tot aan het einde
+* Documentatie was laat of niet klaar.
+
+
+
 ## Zelf reflectie
 
 ### Sprint 1:
