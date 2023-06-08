@@ -37,3 +37,55 @@ Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voo
 ### 08 - 06
 
 ### 09 - 06
+
+***
+
+# Retrospective
+
+## Zelf reflectie
+
+### Sprint 1:
+**Björn:**
+* Nam te veel verantwoordelijkheid op me op
+* Te lang bezig netwerken
+
+**Jaimy:**
+* Beter m’n bugs communiceren i.p.v. proberen zelf op te lossen
+* Mijn trello taken beter bijhouden
+* Op tijd komen (vaak om 9:30 of later op school) **Iedere Sprint
+
+### Sprint 2:
+**Björn:**
+* Verloor geduld met Riley en Jori
+* Werk uit handen nemen
+* Te veel smash bros gespeeld
+
+**Jaimy:**
+* Langzame productie van mijn kant
+* Liet me veel afleiden door artist
+
+### Meivakantie:
+**Björn:**
+* Kwam afspraken niet na
+* Te veel bezig met persoonlijke game jam
+
+**Jaimy:**
+* Veel persoonlijke afspraken tijdens meivakantie dus te weinig gemaakt 
+
+### Sprint 3:
+**Björn:**
+* Communicatie & Management opgegeven met Riley & Jori
+* Slechte mind-set en lage motivatie
+
+**Jaimy:**
+* Te weinig gedocumenteerd
+* Late reacties van mijn kant
+* Was meer bezig met andere hun taken overnemen en verwerken i.p.v. nieuwe features maken en verwerken
+
+### Reperatie Sprint:
+**Björn:**
+* Te brede ingeplande deadlines, zorgde voor afleiding terwijl we sneller klaar konden zijn.
+
+**Jaimy:**
+* Usertest 1 had beter voorbereid kunnen zijn met dingen zoals audiolevel en video checks voor het opnemen van user test (opgelost voor 2de User test)
+
