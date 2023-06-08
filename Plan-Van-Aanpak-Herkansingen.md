@@ -12,7 +12,7 @@
     * ~~Voledig uitgewerkt digitale One Page~~ [5-6]
 
 * Technisch ontwerp verder uitwerken en onderbouwen
-    * Railmovement Systeem onderbouwen [Verschillende behaviours waypoints]
+    * ~~Railmovement Systeem onderbouwen [Verschillende behaviours waypoints]~~ [7-6]
     * ~~Oude + Nieuwe Camera Systeem (voor "Sprint 5")~~ [6-6]
     * Gunmovement
 
