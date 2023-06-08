@@ -36,8 +36,6 @@ Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voo
 
 ### 08 - 06
 
-### 09 - 06
-
 ***
 
 # Retrospective
