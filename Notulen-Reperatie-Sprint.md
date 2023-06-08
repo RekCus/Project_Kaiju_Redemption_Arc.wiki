@@ -26,15 +26,29 @@ Buitenom, hebben we in de middag ons plan van aanpak voorbereid en hebben we voo
 
 ### 02 - 06
 
+Gezamelijk hebben we het plan van aanpak voledig uitgewerkt en genoteerd. Dit met de whiteboard bijgehouden en opgesteld met de extra kennis opgedaan met de gesprekken met Erwin en Silvan. 
+
+Daarna hebben de Usertesting voorbereid met vragen en software, die we later in de middag hebben uitgevoerd op Martijn. Hieruit was de audio wat moeilijker bij te houden, maar de notule was duidelijk en hebben we het met ondertieleling proberen te verduidelijken. Plannen voor vebetering user-test gemaakt. Afgesproken om een externe microfoon te gebruiken.
+
 ### Weekend
 
 ### 05 - 06
 
+Vandaag begonnen met het opzetten van een stevig en duidelijk trello bord terwijl we ook een goed begin hebben gemaakt met het functioneel ontwerp en deze voor 90% afgemaakt. 
+
+Een flowchart opgezet voor de gameplayloop en een tweede user test uitgevoerd. Waar we nieuwe userstories en optimalisaties uit hielden. Deze in de trello gewerkt. Ook was de audio een stuk duidelijker vanuit Jaimy's externe microfoon die apart op een tweede laptop opnam. De eerste test was verwerkt in de Github Wiki. 
+
 ### 06 - 06
+
+Functioneel Ontwerp afgemaakt zodat we een begin konden maken Technisch ontwerp. Die vervolgens afgerond en tijdens documentatie daarvan een bug gerealiseerd Bezier curve die uiteindelijk ook gefixed is. Tweede usertest compleet verwerkt in de Github Wiki. Laatste Userstories in Trello verwerkt op basis van User-Test 2
 
 ### 07 - 06
 
+Gezamelijk met artists, Ray en Luc, gezeten om voorbereidingen te maken voor CGI Presentatie en mock daarvoor. Moc was niet goed gecommuniceerd van te voren, en we kregen als resultaat weinig feedback daarop. Actie ondernomen om Silvan de volgende dag te spreken om verduidelijking te creëeren over de presentatie. Kleine retrospective gehad gezamelijk met de artists.
+
 ### 08 - 06
+
+Retrospective compleet uitgewerkt. Ligte aanpassingen aan de presentatie liggend aan verduidelijking Silvan en Retrospect. 
 
 ***
 
