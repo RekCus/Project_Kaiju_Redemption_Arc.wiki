@@ -121,7 +121,29 @@ Con's:
 * Final concept was laat, veel werd geschrapt tot aan het einde
 * Documentatie was laat of niet klaar.
 
+### Reperatie Sprint
 
+Pro's:
+* Teams gesplitst Bjorn & Jaimy, Riley & Jori. 
+* Motivatie
+* Moraal
+* Uitgebreide planning met deadlines
+* Whiteboard
+* Goede communicatie
+* Productie van documentatie
+* Aan planning gehouden.
+* Usertest 2
+* Bug fixes van de Bezier curve
+* Artists hielpen met documentatie (Artists pipeline, One page, presentatie)
+* Communicatie met de docenten
+
+In-Betweens:
+* User test 1 (Ging goed, maar audio was minder)
+
+Con's:
+* Afleidingen (Ook vanuit artists)
+
+***
 
 ## Zelf reflectie
 
