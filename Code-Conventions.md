@@ -1,6 +1,8 @@
-## Coding conventions
+## Reasoning
 > We use the regular C# Coding conventions set by Microsoft. These are quite easy to follow and most resources online follow them, making it easy to implement any outside code if deemed necessary while making it easier for others to understand our code at a glance. You can find a more in-depth dive into these conventions here [C# Common Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
 <br>
+
+## Code conventions
 •	Namespaces: PascalCase.
 
 ```csharp
