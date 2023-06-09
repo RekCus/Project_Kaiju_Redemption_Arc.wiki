@@ -59,7 +59,8 @@ Private > Protected > Public
     private float _number1;
     private float _number2;
     private float _number3;
-}```
+}
+```
 No:
 ```csharp
 {
@@ -97,7 +98,7 @@ public class Ferrt()
 •	Use proper brace style: braces on their own line.
 <br>Yes:
 ```csharp
-public class James()
+public class James
 {
 
 }
