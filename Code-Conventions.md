@@ -1,17 +1,38 @@
 ## Naming conventions
 
 •	Namespaces: PascalCase.
+```csharp
+namespace Dingus 
+{
 
+}
+```
 •	Classes & Methods: PascalCase.
-
+```csharp
+public class Dingus
+{
+    private void ArmingTheNugget()
+    {
+         print("I'm arming the nug!");
+    }
+}
+```
 •	Fields: camelCase.
-
+```csharp
+private int gritAmount = 1;
+```
 •	Static Fields: PascalCase.
-
+```csharp
+public static string Name = "Frank"
+```
 •	Properties: PascalCase.
+```csharp
 
+```
 •	Parameters: camelCase.
+```csharp
 
+```
 •	“On” prefix for events and actions.
 
 ## Best practices
