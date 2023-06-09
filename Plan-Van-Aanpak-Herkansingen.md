@@ -26,17 +26,17 @@
 # K3 
 
 * Sprint Retrospectives examen perioden
-    * Samenwerkings processen
-    * Individuele reflectie op sprints
+    * ~~Samenwerkings processen~~[8-6]
+    * ~~Individuele reflectie op sprints~~[8-6]
     * Beoordeeling/Advies van klant
 
 * Sprint Retrospectives sprint 4
-    * Mock Sprint Review houden met Alumni
-    * Reflectie samenwerkings process finale sprint
-    * Reflectie process splitsting van teams.
-        * Hoe hebben we het aangepakt, hoe hebben we het ervaren. 
+    * ~~Mock Sprint Review houden met Alumni~~[7-6]
+    * ~~Reflectie samenwerkings process finale sprint~~[8-6]
+    * ~~Reflectie process splitsting van teams.~~[8-6]
+        * ~~Hoe hebben we het aangepakt, hoe hebben we het ervaren.~~[8-6]
 
-* Opzetten presentatie plannen voor 'sprint 5' voor CGI-Gesprek
-    * Op basis van de usertest een Optimalisatie lijst en Verbeterpunten.
-    * Google Slides presentatie voorbereiden (Hulp van Luc mogelijk)
-    * Plan van aanpak voor fictieve vijfde sprint.
+* ~~Opzetten presentatie plannen voor 'sprint 5' voor CGI-Gesprek~~
+    * ~~Op basis van de usertest een Optimalisatie lijst en Verbeterpunten.~~[6-6]
+    * ~~Google Slides presentatie voorbereiden (Hulp van Luc mogelijk)~~[7-6]
+    * ~~Plan van aanpak voor fictieve vijfde sprint.~~[7-6]
