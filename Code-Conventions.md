@@ -129,7 +129,7 @@ if(headphones.IsStinky)
 return; 
 ```
 •       Avoid nesting with returns
-See above
+See above <br>
 •	Be cautious with public fields, prefer properties.
 
 
